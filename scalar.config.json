@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.scalar.com/schema/scalar-config-next.json",
+  "scalar": "2.0.0",
+  "info": {
+    "title": "Hatz AI REST API",
+    "description": "The Secure AI Platform for MSPs and SMBs"
+  },
+  "siteConfig": {
+    "logo": "https://api.scalar.com/cdn/images/nBpgeZty1GbcSkdc4dadq/EyMFyMNAzJvUSVizWPH2G.png",
+    "theme": "purple"
+  },
+  "navigation": {
+    "routes": {
+      "/": {
+        "type": "group",
+        "title": "Hatz AI",
+        "children": {
+          "": {
+            "title": "Hatz AI REST API",
+            "type": "page",
+            "filepath": "docs/content/index.md"
+          },
+          "/chat-completions": {
+            "title": "Chat Completions",
+            "type": "page",
+            "filepath": "docs/content/chat-completions.md"
+          },
+          "/app-builder": {
+            "title": "App Builder",
+            "type": "page",
+            "filepath": "docs/content/app-builder.md"
+          },
+          "/file-upload": {
+            "title": "File Upload",
+            "type": "page",
+            "filepath": "docs/content/file-upload.md"
+          },
+          "/admin-management": {
+            "type": "group",
+            "title": "Admin Management - Beta",
+            "mode": "folder",
+            "icon": "phosphor/regular/sparkle",
+            "children": {
+              "/admin-user": {
+                "title": "Admin - User",
+                "type": "page",
+                "filepath": "docs/content/admin-management/admin-user.md"
+              },
+              "/admin-tenant": {
+                "title": "Admin - Tenant",
+                "type": "page",
+                "filepath": "docs/content/admin-management/admin-tenant.md"
+              },
+              "/admin-tenant-templates": {
+                "title": "Admin - Tenant Templates",
+                "type": "page",
+                "filepath": "docs/content/admin-management/admin-tenant-templates.md"
+              },
+              "/admin-package": {
+                "title": "Admin - Package",
+                "type": "page",
+                "filepath": "docs/content/admin-management/admin-package.md"
+              }
+            }
+          },
+          "/api": {
+            "type": "openapi",
+            "filepath": "docs/api-reference/openapi.json",
+            "title": "API Reference"
+          }
+        }
+      }
+    }
+  }
+}
