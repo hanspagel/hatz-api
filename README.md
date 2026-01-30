@@ -37,7 +37,7 @@ This repository includes a GitHub Action workflow that automatically validates t
 starter/
 ├── docs/
 │   ├── api-reference/      # OpenAPI documents
-│   └── guides/             # Free-form text
+│   └── content/            # Free-form text
 ├── scalar.config.json      # Configuration
 ```
 
